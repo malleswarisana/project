@@ -1,0 +1,67 @@
+/* Global */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #e3f2fd, #fce4ec);
+  min-height: 100vh;
+}
+
+/* Login container */
+.login-container {
+  width: 360px;
+  margin: 120px auto;
+  padding: 35px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+/* Login heading */
+.login-container h2 {
+  margin-bottom: 10px;
+  color: #1976d2;
+}
+
+/* Subtitle look */
+.login-container::before {
+  content: "Secure • Confidential • Supportive";
+  display: block;
+  font-size: 13px;
+  color: #777;
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+.login-container input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+/* Focus effect */
+.login-container input:focus {
+  outline: none;
+  border-color: #1976d2;
+}
+
+/* Login button */
+.login-container button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background: linear-gradient(90deg, #1976d2, #42a5f5);
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.login-container button:hover {
+  opacity: 0.9;
+}
